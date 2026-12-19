@@ -1,0 +1,11 @@
+app = "ccsd-home-review"
+primary_region = "sjc"
+
+[http_service]
+  internal_port = 80
+  force_https = true
+  auto_stop_machines = "off"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "256mb"
